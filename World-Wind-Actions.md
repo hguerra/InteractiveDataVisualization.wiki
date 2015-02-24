@@ -1,4 +1,4 @@
-Action | Description | Joystick Action | Kinect Action
+Action | Description | Joystick Movement | Kinect Movement
 ------ | ----------- | --------------- | -------------
 **View Panning Up** | Rotate the world to up | Press the _up_ button | To define
 **View Panning Down** | Rotate the world to down | Press the _down_ button | To define
