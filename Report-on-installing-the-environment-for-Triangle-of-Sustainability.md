@@ -1,5 +1,3 @@
-## Report on installing the environment for Triangle of Sustainability
-
 Carneiro, Heitor Guerra.
 
 February 23 2015, Version 1.
