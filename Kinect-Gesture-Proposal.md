@@ -61,6 +61,10 @@ Remove screen data can be done by closing the hand over the remove icon on the s
 
 The Sequential presentation of data can be done by closing the hand over the icon after the selected data.
 
+This example describes the above features.
+
+![Example](http://nsae02.casimages.net/img/2015/03/09/150309092303663037.png)
+
 ## References
 
 https://www.youtube.com/watch?v=5vYnwiCkk-g
