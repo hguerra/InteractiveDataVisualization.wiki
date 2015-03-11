@@ -49,7 +49,7 @@ The movement to the left back to the previous year.
 The visualization of multiple geographics data can be done by selecting the data through a list.
 The list has the option to persist and remove the data .
 
-### Timeline Mode
+### Timeline 
 
 The Sequential presentation of data can be done by closing the hand over the icon after the selected data.
 
