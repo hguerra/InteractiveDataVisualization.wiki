@@ -1,6 +1,6 @@
 Carneiro, Heitor Guerra.
 
-March 09 2015.
+March 09, 2015.
 
 This document describes the proposed gestures to the Triangle of sustainability.
 
