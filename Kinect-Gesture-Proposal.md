@@ -55,7 +55,7 @@ The Sequential presentation of data can be done by closing the hand over the ico
 
 This example describes the above features.
 
-![Example](http://nsae02.casimages.net/img/2015/03/09/150309092303663037.png)
+![Example](http://nsae02.casimages.net/img/2015/03/11/150311080407939823.png)
 
 ## References
 
