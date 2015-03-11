@@ -1,6 +1,6 @@
 Carneiro, Heitor Guerra.
 
-March 09 2015, Version 1.
+March 09 2015.
 
 This document describes the proposed gestures to the Triangle of sustainability.
 
@@ -30,32 +30,24 @@ The configuration mode can be activated with  closed left hand and the right han
 
 ### Time Selection
 
-The upward movement advances to the next year.
+The upward movement advances to the next data.
 
-The downward movement back to the previous year.
+The downward movement back to the previous data.
 
 
 ### Change Data
 
-The movement to the right advances to the next data.
+The movement to the right advances to the next year.
 
-The movement to the left back to the previous data.
+The movement to the left back to the previous year.
 
 ![SetupMode](http://nsae02.casimages.net/img/2015/03/09/150309073906563110.png)
 
 
 ### View Data
 
-The selection of data can be done by closing the hand over the data.
-
-
-### Hold Data
-
-The persistence of data can be done by closing the hand over the icon on the screen.
-
-### Remove Data
-
-Remove screen data can be done by closing the hand over the remove icon on the screen.
+The visualization of multiple geographics data can be done by selecting the data through a list.
+The list has the option to persist and remove the data .
 
 ### Timeline Mode
 
