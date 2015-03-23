@@ -62,7 +62,7 @@ After creating a new Java project in Eclipse, the first step is import the Simpl
 The Processing applications in Eclipse there are some characteristics:
 * Extends PApplet
 * System call: PApplet.main()
-* Required methods: setup() e draw()
+* Required methods: setup() and draw()
 
 The applications without main method can be running with right click on Class, select Run as, and after Java Applet.
 
