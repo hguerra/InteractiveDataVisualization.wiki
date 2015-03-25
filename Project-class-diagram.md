@@ -1,4 +1,3 @@
-# Class Diagram 
 
 This is the first version of the gesture controller diagram.
 
