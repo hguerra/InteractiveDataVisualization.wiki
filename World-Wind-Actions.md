@@ -28,14 +28,14 @@ Using the opening and closing of hand motion creates the globe displacement, sim
 
 The configuration mode can be activated with  closed left hand and the right hand in the movement  direction.
 
-### Time Selection
+### Change Data
 
 The upward movement advances to the next data.
 
 The downward movement back to the previous data.
 
 
-### Change Data
+### Time Selection
 
 The movement to the right advances to the next year.
 
