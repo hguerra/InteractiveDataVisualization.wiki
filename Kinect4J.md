@@ -1,0 +1,3 @@
+Kinect4j is an API to facilitate integration of full-body control with NUI applications using either OpenNI or the Microsoft Kinect for Windows skeleton tracking software.This project it is free to use and distribute for both commercial and noncommercial purposes.  However, you must still abide by the licensing terms of any third party software you install for skeleton tracking (either OpenNI software or Microsoft Kinect for Windows).  
+
+[Kinect4j Repository](https://bitbucket.org/heitorcarneiro/kinect4j)
